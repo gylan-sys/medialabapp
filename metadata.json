@@ -1,0 +1,8 @@
+{
+  "name": "limsapp",
+  "description": "Comprehensive LIMS focusing on material and inventory management for laboratories. Features include laboratory analysis reagent tracking, advanced warehouse/stock control, and cross-lab reagent borrowing system.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
